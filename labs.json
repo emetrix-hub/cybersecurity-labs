@@ -1,0 +1,15 @@
+{
+  "series": "Cybersecurity Practical Labs",
+  "labs": [
+    {
+      "id": "001",
+      "slug": "lab-001-physical-security-countermeasures",
+      "title": { "en": "Physical security countermeasures", "de": "Physische Sicherheitsmaßnahmen" },
+      "topics": ["physical security", "access control", "surveillance", "visitor logging"],
+      "result": { "points": 4, "max": 4, "percent": 100 },
+      "path": "labs/001-physical-security-countermeasures",
+      "cover": "labs/001-physical-security-countermeasures/images/cover.png",
+      "links": { "youtube": null, "tiktok": null, "instagram": null, "facebook": null }
+    }
+  ]
+}
