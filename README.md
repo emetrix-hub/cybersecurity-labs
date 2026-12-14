@@ -2,7 +2,7 @@
 
 Hands-on cybersecurity labs, explained in plain words. I work through each lab, write down what I did and why it matters, and make a short video about it.
 
-**Author:** Abdul Obaidy, on the way to a SOC Analyst role
+**Author:** Abdul Naasir Obaidy, on the way to a SOC Analyst role
 
 ## Labs
 
