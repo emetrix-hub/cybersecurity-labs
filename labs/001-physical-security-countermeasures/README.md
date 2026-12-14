@@ -8,7 +8,7 @@
 | **Focus** | Physical access control, surveillance, deterrence, accountability |
 | **Result** | 4 of 4 tasks completed, score 100% |
 | **Date** | December 2026 |
-| **Video** | [YouTube channel](https://www.youtube.com/@Baktrust_tech) (English, with English and German subtitles) |
+| **Video** | [Watch on YouTube](https://youtu.be/7z8DdJXc3Ts) (2:22, English, with English and German subtitles) |
 
 ## Summary
 

@@ -9,7 +9,7 @@
       "result": { "points": 4, "max": 4, "percent": 100 },
       "path": "labs/001-physical-security-countermeasures",
       "cover": "labs/001-physical-security-countermeasures/images/cover.png",
-      "links": { "youtube": null, "tiktok": null, "instagram": null, "facebook": null }
+      "links": { "youtube": "https://youtu.be/7z8DdJXc3Ts", "tiktok": null, "instagram": null, "facebook": null }
     }
   ]
 }

@@ -8,7 +8,7 @@ Hands-on cybersecurity labs, explained in plain words. I work through each lab, 
 
 | No. | Lab | Topic | Result | Video |
 | --- | --- | --- | --- | --- |
-| 001 | [Physical security countermeasures](labs/001-physical-security-countermeasures/README.md) | Access control, surveillance, signage, visitor logging | 4 of 4 tasks, 100% | [YouTube channel](https://www.youtube.com/@Baktrust_tech) |
+| 001 | [Physical security countermeasures](labs/001-physical-security-countermeasures/README.md) | Access control, surveillance, signage, visitor logging | 4 of 4 tasks, 100% | [Watch on YouTube](https://youtu.be/7z8DdJXc3Ts) |
 
 ## How each lab is documented
 
